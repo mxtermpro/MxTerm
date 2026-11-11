@@ -36,7 +36,7 @@ Command Recipes (`Cmd+J`) does not use Ollama or any model. It is a fixed set of
 
 ## Free and Pro
 
-Nothing here needs Pro. The Free plan has no pane limit and saves up to 5 SSH hosts. The cap matters once you manage more than 5 remote hosts.
+Nothing here needs Pro. You can split as many panes as you like on the Free plan, and it saves up to 5 SSH hosts. The cap matters once you manage more than 5 remote hosts.
 
 ## FAQ
 

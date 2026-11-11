@@ -31,7 +31,7 @@ The Token Meter in the title bar gives each agent a row, with an hourly sparklin
 
 ## Free and Pro
 
-Everything above works on the Free plan: unlimited panes, worktree isolation, broadcast and a Control Room with 2 agents. Two agents fit comfortably. Limits only show up when you add a third agent to one room, or manage many SSH hosts.
+Everything above works on the Free plan: the panes you split yourself are not capped, plus worktree isolation, broadcast and a Control Room with 2 agents. Two agents fit comfortably. Limits only show up when you add a third agent to one room, or manage many SSH hosts.
 
 ## When it does not work
 

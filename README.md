@@ -10,7 +10,7 @@
 [![mxterm.net](https://img.shields.io/badge/mxterm.net-7b61ff?style=for-the-badge)](https://mxterm.net)
 [![15 guides](https://img.shields.io/badge/Guides-15-22d3ee?style=for-the-badge)](docs/README.md)
 &nbsp;
-![Free plan: no pane limit](https://img.shields.io/badge/Free%20plan-no%20pane%20limit-black)
+![Free plan: no cap on the panes you split yourself](https://img.shields.io/badge/Free%20plan-split%20panes%20freely-black)
 ![macOS notarized](https://img.shields.io/badge/macOS-Notarized-1f9d55)
 ![27 agent CLIs](https://img.shields.io/badge/Works%20with-27%20agent%20CLIs-black)
 
@@ -109,7 +109,7 @@ MobaXterm, iTerm2 and Termius are excellent tools. MXterm Pro is built for a nar
 ## FAQ
 
 **Is MXterm Pro free?**
-Yes. The Free plan has no limit on terminal panes. It includes up to 5 saved SSH hosts, a Control Room with 2 agents, git worktree isolation, the Token Meter and Command Recipes. Pro removes the limits on hosts, rooms and members. It is a one-time payment, not a subscription. See [pricing](https://mxterm.net/pricing).
+Yes. On the Free plan you can split as many terminal panes as you like yourself. Panes that agents open for you are limited on Free, and Pro raises that limit. Free also includes up to 5 saved SSH hosts, a Control Room with 2 agents, git worktree isolation, the Token Meter and Command Recipes. Pro removes the limits on hosts, rooms and members. It is a one-time payment, not a subscription. See [pricing](https://mxterm.net/pricing).
 
 **Does MXterm Pro install Claude Code or Codex for me?**
 No. Install the agent CLIs you want and sign in with your own account. MXterm Pro runs them in panes. → [Install guide](docs/install.md)

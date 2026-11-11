@@ -26,7 +26,7 @@ Some deploys need a `.env`, a TLS certificate or a config mount on the server be
 
 ## Free and Pro
 
-The Free plan has no pane limit and saves up to 5 SSH hosts. Pro removes the host cap.
+You can split as many panes as you like on the Free plan, and it saves up to 5 SSH hosts. Pro removes the host cap.
 
 ## FAQ
 
